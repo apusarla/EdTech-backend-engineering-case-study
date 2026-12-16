@@ -130,6 +130,3 @@ Technical descriptions and conceptual diagrams are provided for professional and
 Backend Software Engineering | Python | Cloud & DevOps
 
 [GitHub Profile](https://github.com/apusarla)
-Backend Software Engineering | Python | Cloud & DevOps
-
-[GitHub Profile](https://github.com/apusarla)
